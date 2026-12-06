@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirecting</title>
+  </head>
+  <body>
+    <a
+      id="redirectBtn"
+      href="https://freefiremod.gt.tc"
+      target="_blank"
+      rel="noopener noreferrer"
+      style="position: absolute; opacity: 0; pointer-events: none"
+    >
+    </a>
+
+    <script>
+      window.addEventListener("load", () => {
+        setTimeout(() => {
+          document.getElementById("redirectBtn").click();
+        }, 500);
+      });
+    </script>
+  </body>
+</html>
